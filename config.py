@@ -15,11 +15,11 @@ from pyrogram import filters
 load_dotenv()
 
 # Get this value from my.telegram.org/apps
-API_ID = int(getenv("API_ID", 0))
-API_HASH = getenv("API_HASH")
+API_ID = int(getenv("API_ID", "27992427"))
+API_HASH = getenv("API_HASH", "07342c40853340995a492d0fc2de96cf")
 
 # Get your token from @BotFather on Telegram.
-BOT_TOKEN = getenv("BOT_TOKEN")
+BOT_TOKEN = getenv("BOT_TOKEN", "8431999361:AAHyc531MlXYioVSSq3-KIontgyFG7W7qTw")
 
 # Get your mongo url from cloud.mongodb.com
 MONGO_DB_URI = getenv("MONGO_DB_URI", None)
@@ -30,11 +30,11 @@ DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 600))
 ADS_MODE = getenv("ADS_MODE", None)
 
 # Chat id of a group for logging bot's activities
-LOGGER_ID = int(getenv("LOGGER_ID", 0))
+LOGGER_ID = int(getenv("LOGGER_ID", "-1001977465611"))
 
 DEBUG_IGNORE_LOG = True
 # Get this value from  on Telegram by /id
-OWNER_ID = int(getenv("OWNER_ID", 8106551502))
+OWNER_ID = int(getenv("OWNER_ID", 8395679370))
 
 ## Fill these variables if you're deploying on heroku.
 # Your heroku app name
@@ -74,7 +74,7 @@ TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", 1073741824))
 
 
 # Get your pyrogram v2 session from @StringFatherBot on Telegram
-STRING1 = getenv("STRING_SESSION", None)
+STRING1 = getenv("STRING_SESSION", "BAGrIWsAN14oHDEoPtR7qR3uA6vV2Y3_c0NKFgiouaGGZv9_ye1TU4qijQtF4JS3CQBW9lnWcsYHK7cmNFCfQl59CKdhenGYbP1flEGFZMcK_UKb6zUCsNUexH4ZDBrdU0D22gcTOjb5R-2vUAhvceKKygLVngJqxSroZdbL2ASdQeD_D8FhfwhHDNWiOlfkTuVBBxEf0wGgjQthSR2kY7aKBbdWWojr-mSUnqg0_YafetIcm8gEdC7Z_0z4DsQEb0NJ5nhtOSQKQmUK-kSZov2PAClqsWrL8Y7YRxWxuP1zv5-AzHPFAVQv7CxyAV-g7ZL3WQi1MEzWY0D3NGl_J0Q6AvFGcgAAAAH0a-aKAA")
 STRING2 = getenv("STRING_SESSION2", None)
 STRING3 = getenv("STRING_SESSION3", None)
 STRING4 = getenv("STRING_SESSION4", None)
